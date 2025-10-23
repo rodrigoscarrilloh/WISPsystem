@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.sistemawisp.controller.HelloController">
+   <children>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0">
+         <children>
+            <AnchorPane fx:id="login" layoutX="300.0" layoutY="5.0" prefHeight="408.0" prefWidth="300.0">
+               <children>
+                  <Label layoutX="14.0" layoutY="66.0" text="Iniciar Sesion">
+                     <font>
+                        <Font name="Verdana" size="30.0" />
+                     </font>
+                     <textFill>
+                        <LinearGradient endX="1.0" endY="1.0">
+                           <stops>
+                              <Stop>
+                                 <color>
+                                    <Color red="0.007843137718737125" green="0.43529412150382996" blue="0.6941176652908325" />
+                                 </color>
+                              </Stop>
+                              <Stop offset="1.0">
+                                 <color>
+                                    <Color red="0.13333334028720856" green="0.48235294222831726" blue="0.05098039284348488" />
+                                 </color>
+                              </Stop>
+                           </stops>
+                        </LinearGradient>
+                     </textFill>
+                  </Label>
+                  <TextField fx:id="user_login" layoutX="45.0" layoutY="144.0" opacity="0.7" prefHeight="30.0" prefWidth="220.0" promptText="Usuario" styleClass="txtfLogin" stylesheets="@css/loginDesing.css">
+                     <opaqueInsets>
+                        <Insets />
+                     </opaqueInsets>
+                  </TextField>
+                  <Button fx:id="loginBtn" layoutX="206.0" layoutY="287.0" mnemonicParsing="false" onAction="#loginBtnoo" stylesheets="@css/loginDesing.css" text="Ingresar" textFill="WHITE">
+                     <styleClass>
+                        <String fx:value="gradiente" />
+                        <String fx:value="buttonLogin" />
+                     </styleClass></Button>
+                  <PasswordField fx:id="pswd_login" layoutX="45.0" layoutY="193.0" prefHeight="30.0" prefWidth="220.0" promptText="Contraseña" styleClass="txtfLogin" stylesheets="@css/loginDesing.css" />
+                  <Hyperlink fx:id="forgotPasswd" layoutX="45.0" layoutY="243.0" text="¿Olvidaste tu contraseña?" />
+               </children>
+            </AnchorPane>
+            <AnchorPane fx:id="registerAcc" layoutX="-2.0" prefHeight="400.0" prefWidth="300.0">
+               <children>
+                  <Label layoutX="6.0" layoutY="14.0" text="Registrar cuenta ">
+                     <font>
+                        <Font name="Verdana" size="30.0" />
+                     </font>
+                     <textFill>
+                        <LinearGradient endX="1.0" endY="1.0">
+                           <stops>
+                              <Stop>
+                                 <color>
+                                    <Color red="0.007843137718737125" green="0.43529412150382996" blue="0.6941176652908325" />
+                                 </color>
+                              </Stop>
+                              <Stop offset="1.0">
+                                 <color>
+                                    <Color red="0.13333334028720856" green="0.48235294222831726" blue="0.05098039284348488" />
+                                 </color>
+                              </Stop>
+                           </stops>
+                        </LinearGradient>
+                     </textFill>
+                  </Label>
+                  <TextField fx:id="user_register" layoutX="46.0" layoutY="69.0" opacity="0.7" prefHeight="30.0" prefWidth="220.0" promptText="Usuario" styleClass="txtfLogin" stylesheets="@css/loginDesing.css">
+                     <opaqueInsets>
+                        <Insets />
+                     </opaqueInsets>
+                  </TextField>
+                  <Button fx:id="regisAccBtt" layoutX="202.0" layoutY="361.0" mnemonicParsing="false" onAction="#RegisAccBtt" stylesheets="@css/loginDesing.css" text="Registrar" textFill="WHITE">
+                     <styleClass>
+                        <String fx:value="gradiente" />
+                        <String fx:value="buttonLogin" />
+                     </styleClass>
+                  </Button>
+                  <PasswordField fx:id="pswd_register" layoutX="46.0" layoutY="150.0" prefHeight="30.0" prefWidth="220.0" promptText="Contraseña" styleClass="txtfLogin" stylesheets="@css/loginDesing.css" />
+                  <PasswordField fx:id="confPswd_register" layoutX="46.0" layoutY="193.0" prefHeight="30.0" prefWidth="220.0" promptText="Confirmar contraseña" styleClass="txtfLogin" stylesheets="@css/loginDesing.css" />
+                  <TextField fx:id="correo_register" layoutX="46.0" layoutY="231.0" opacity="0.7" prefHeight="30.0" prefWidth="220.0" promptText="Correo" styleClass="txtfLogin" stylesheets="@css/loginDesing.css">
+                     <opaqueInsets>
+                        <Insets />
+                     </opaqueInsets>
+                  </TextField>
+                  <TextField fx:id="nombre_register" layoutX="46.0" layoutY="110.0" opacity="0.7" prefHeight="30.0" prefWidth="220.0" promptText="Nombre" styleClass="txtfLogin" stylesheets="@css/loginDesing.css">
+                     <opaqueInsets>
+                        <Insets />
+                     </opaqueInsets>
+                  </TextField>
+                  <ComboBox fx:id="quesRegister" layoutX="46.0" layoutY="272.0" onAction="#regLQuestionList" prefHeight="30.0" prefWidth="220.0" promptText="Pregunta" />
+                  <TextField fx:id="answRegister" layoutX="46.0" layoutY="314.0" prefHeight="30.0" prefWidth="220.0" promptText="Respuesta" styleClass="txtfLogin" stylesheets="@css/loginDesing.css" />
+               </children>
+            </AnchorPane>
+            <AnchorPane fx:id="slideForm" prefHeight="408.0" prefWidth="300.0" styleClass="gradiente" stylesheets="@css/loginDesing.css">
+               <children>
+                  <Label layoutX="51.0" layoutY="274.0" text="Crear Cuenta" textFill="#fcfcfc">
+                     <font>
+                        <Font name="Verdana" size="30.0" />
+                     </font>
+                  </Label>
+                  <ImageView fitHeight="145.0" fitWidth="300.0" layoutY="64.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@assets/ico-rLogo.png" />
+                     </image>
+                  </ImageView>
+                  <Button fx:id="tengoCuen" layoutX="32.0" layoutY="328.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="38.0" prefWidth="237.0" styleClass="createButton" stylesheets="@css/loginDesing.css" text="Tengo una cuenta" textFill="WHITE" visible="false">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="creAccButt" layoutX="32.0" layoutY="328.0" mnemonicParsing="false" onAction="#switchForm" prefHeight="38.0" prefWidth="237.0" styleClass="createButton" stylesheets="@css/loginDesing.css" text="Registrar cuenta" textFill="WHITE">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Button>
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+   </children>
+</StackPane>

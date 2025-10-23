@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="829.0" prefWidth="487.0" stylesheets="@css/mainDesing.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.sistemawisp.controller.controllerModifier">
+   <children>
+      <AnchorPane layoutY="123.0" prefHeight="705.0" prefWidth="487.0" styleClass="white-bg" stylesheets="@css/mainDesing.css">
+         <children>
+            <AnchorPane layoutX="12.0" layoutY="12.0" prefHeight="679.0" prefWidth="463.0" stylesheets="@css/mainDesing.css">
+               <styleClass>
+                  <String fx:value="radius" />
+                  <String fx:value="shadow" />
+                  <String fx:value="white-bg" />
+               </styleClass>
+               <children>
+                  <Label layoutX="14.0" layoutY="14.0" styleClass="camposAddClient" stylesheets="@css/mainDesing.css" text="Nombre">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <ImageView fitHeight="200.0" fitWidth="200.0" layoutX="249.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@assets/modifierClient.png" />
+                     </image>
+                  </ImageView>
+                  <TextField fx:id="nameClient" layoutX="14.0" layoutY="39.0" prefHeight="30.0" prefWidth="200.0" stylesheets="@css/mainDesing.css">
+                     <styleClass>
+                        <String fx:value="radius" />
+                        <String fx:value="colorCamposAddClient" />
+                     </styleClass>
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </TextField>
+                  <Label layoutX="14.0" layoutY="76.0" styleClass="camposAddClient" stylesheets="@css/mainDesing.css" text="Apellido Paterno">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="lastNameP" layoutX="14.0" layoutY="101.0" prefHeight="30.0" prefWidth="200.0" stylesheets="@css/mainDesing.css">
+                     <styleClass>
+                        <String fx:value="radius" />
+                        <String fx:value="colorCamposAddClient" />
+                     </styleClass>
+                  </TextField>
+                  <Label layoutX="14.0" layoutY="137.0" styleClass="camposAddClient" stylesheets="@css/mainDesing.css" text="Apellido Materno">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="lastNameM" layoutX="14.0" layoutY="162.0" prefHeight="30.0" prefWidth="200.0" stylesheets="@css/mainDesing.css">
+                     <styleClass>
+                        <String fx:value="radius" />
+                        <String fx:value="colorCamposAddClient" />
+                     </styleClass>
+                  </TextField>
+                  <Label layoutX="14.0" layoutY="199.0" styleClass="camposAddClient" stylesheets="@css/mainDesing.css" text="Dirección">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="addressClient" layoutX="14.0" layoutY="224.0" prefHeight="30.0" prefWidth="429.0" stylesheets="@css/mainDesing.css">
+                     <styleClass>
+                        <String fx:value="radius" />
+                        <String fx:value="colorCamposAddClient" />
+                     </styleClass>
+                  </TextField>
+                  <Label layoutX="14.0" layoutY="260.0" styleClass="camposAddClient" stylesheets="@css/mainDesing.css" text="Telefono">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="phoneClient" layoutX="14.0" layoutY="285.0" prefHeight="30.0" prefWidth="200.0" stylesheets="@css/mainDesing.css">
+                     <styleClass>
+                        <String fx:value="radius" />
+                        <String fx:value="colorCamposAddClient" />
+                     </styleClass>
+                  </TextField>
+                  <Label layoutX="232.0" layoutY="260.0" styleClass="camposAddClient" stylesheets="@css/mainDesing.css" text="Email">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="emailClient" layoutX="232.0" layoutY="285.0" prefHeight="30.0" prefWidth="212.0" stylesheets="@css/mainDesing.css">
+                     <styleClass>
+                        <String fx:value="radius" />
+                        <String fx:value="colorCamposAddClient" />
+                     </styleClass>
+                  </TextField>
+                  <DatePicker fx:id="payClient" layoutX="14.0" layoutY="347.0" prefHeight="28.0" prefWidth="200.0" styleClass="colorCamposAddClient" stylesheets="@css/mainDesing.css" />
+                  <Label layoutX="16.0" layoutY="322.0" styleClass="camposAddClient" stylesheets="@css/mainDesing.css" text="Pago">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="232.0" layoutY="320.0" styleClass="camposAddClient" stylesheets="@css/mainDesing.css" text="Paquete">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="packetClient" layoutX="232.0" layoutY="345.0" prefHeight="30.0" prefWidth="212.0" stylesheets="@css/mainDesing.css">
+                     <styleClass>
+                        <String fx:value="radius" />
+                        <String fx:value="colorCamposAddClient" />
+                     </styleClass>
+                  </TextField>
+                  <Label layoutX="14.0" layoutY="386.0" styleClass="camposAddClient" stylesheets="@css/mainDesing.css" text="Modelo antena">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="antennaClient" layoutX="14.0" layoutY="411.0" prefHeight="30.0" prefWidth="200.0" stylesheets="@css/mainDesing.css">
+                     <styleClass>
+                        <String fx:value="radius" />
+                        <String fx:value="colorCamposAddClient" />
+                     </styleClass>
+                  </TextField>
+                  <Label layoutX="232.0" layoutY="384.0" styleClass="camposAddClient" stylesheets="@css/mainDesing.css" text="Router">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="routerClient" layoutX="232.0" layoutY="409.0" prefHeight="30.0" prefWidth="212.0" stylesheets="@css/mainDesing.css">
+                     <styleClass>
+                        <String fx:value="radius" />
+                        <String fx:value="colorCamposAddClient" />
+                     </styleClass>
+                  </TextField>
+                  <Label layoutX="15.0" layoutY="449.0" styleClass="camposAddClient" stylesheets="@css/mainDesing.css" text="ip">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="ipClient" layoutX="14.0" layoutY="476.0" prefHeight="30.0" prefWidth="200.0" stylesheets="@css/mainDesing.css">
+                     <styleClass>
+                        <String fx:value="radius" />
+                        <String fx:value="colorCamposAddClient" />
+                     </styleClass>
+                  </TextField>
+                  <Label layoutX="232.0" layoutY="449.0" styleClass="camposAddClient" stylesheets="@css/mainDesing.css" text="MAC">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="macClient" layoutX="232.0" layoutY="474.0" prefHeight="30.0" prefWidth="200.0" stylesheets="@css/mainDesing.css">
+                     <styleClass>
+                        <String fx:value="radius" />
+                        <String fx:value="colorCamposAddClient" />
+                     </styleClass>
+                  </TextField>
+                  <Label layoutX="14.0" layoutY="515.0" styleClass="camposAddClient" stylesheets="@css/mainDesing.css" text="Contraseña">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="passClient" layoutX="14.0" layoutY="540.0" prefHeight="30.0" prefWidth="200.0" stylesheets="@css/mainDesing.css">
+                     <styleClass>
+                        <String fx:value="radius" />
+                        <String fx:value="colorCamposAddClient" />
+                     </styleClass>
+                  </TextField>
+                  <Button fx:id="addClientButton" layoutX="34.0" layoutY="587.0" mnemonicParsing="false" onMouseClicked="#save" prefHeight="66.0" prefWidth="160.0" stylesheets="@css/mainDesing.css" text="Actualizar">
+                     <styleClass>
+                        <String fx:value="add" />
+                        <String fx:value="buttonClientes" />
+                     </styleClass>
+                  </Button>
+                  <Button fx:id="cleanClientButton" layoutX="259.0" layoutY="587.0" mnemonicParsing="false" onMouseClicked="#cleanButton" prefHeight="66.0" prefWidth="147.0" stylesheets="@css/mainDesing.css" text="Limpiar">
+                     <styleClass>
+                        <String fx:value="buttonClientes" />
+                        <String fx:value="update" />
+                     </styleClass>
+                  </Button>
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+      <ImageView fitHeight="91.0" fitWidth="186.0" layoutX="287.0" layoutY="29.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@assets/ico-rLogo.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="25.0" layoutY="49.0" styleClass="titulosAddClient" stylesheets="@css/mainDesing.css" text="Modificar Cliente" />
+   </children>
+   <styleClass>
+      <String fx:value="gradienteMain" />
+      <String fx:value="mainAddClient" />
+   </styleClass>
+</AnchorPane>

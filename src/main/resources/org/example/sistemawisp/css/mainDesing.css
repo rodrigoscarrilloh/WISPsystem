@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Cal+Sans&display=swap');
+
+.gradienteMain{
+    -fx-background-color: rgb(2,111,177);
+    -fx-background-color: linear-gradient(rgba(2,111,177,1) 20%, rgba(34,123,13,1) 100%);
+
+}
+
+.mainButton {
+    -fx-background-color: transparent;
+    -fx-border-color: #ffff;
+    -fx-border-width: 1px;
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+    -fx-font-family: "Cal Sans", sans-serif;
+    -fx-font-size: 20px;
+}
+
+.mainButton:hover {
+    -fx-background-color: #ffff;
+    -fx-text-fill: linear-gradient(rgba(2,111,177,1) 20%, rgba(34,123,13,1) 100%);
+    -fx-font-size: 20px;
+}
+
+.mainSalir {
+    -fx-background-color: transparent;
+    -fx-border-color: #ffff;
+    -fx-border-width: 1px;
+    -fx-text-fill: white;
+    -fx-font-family: "Cal Sans", sans-serif;
+    -fx-font-size: 12px;
+    -fx-border-radius: 50px;
+    -fx-background-radius: 50px;
+    -fx-cursor: hand;
+}
+
+.mainSalir:hover {
+    -fx-background-color: #ffff;
+    -fx-text-fill: linear-gradient(rgba(2,111,177,1) 20%, rgba(34,123,13,1) 100%);
+}
+
+.shadow {
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 5,0,0,0);
+}
+
+.white-bg {
+    -fx-background-color: #ffff;
+}
+
+.radius {
+    -fx-background-radius: 8px;
+}
+
+.titulos{
+    -fx-font-family: "Cal Sans", sans-serif;
+    -fx-font-size: 30px;
+    -fx-text-fill: linear-gradient(from 0.0% 0.0% to 100.0% 100.0%, #026fb1 0.0%, #227b0d 100.0%);
+}
+
+.table-view {
+    -fx-font-family: "Cal Sans", sans-serif;
+    -fx-background-color: transparent;
+    -fx-border-color: linear-gradient(rgba(2,111,177,1) 20%, rgba(34,123,13,1) 100%);
+    -fx-border-radius: 5px;
+    -fx-border-width: 1.5px;
+    -fx-padding: 0;
+}
+
+.table-view .column-header-background{
+    -fx-background-color: linear-gradient(from 0.0% 0.0% to 100.0% 100.0%, #026fb1 0.0%, #227b0d 100.0%);
+    -fx-background-insets: 0 0 0 0;
+}
+
+.table-view .column-header , .filter{
+    -fx-background-color: transparent;
+    -fx-size: 45px;
+}
+
+.table-view .column-header .label{
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+}
+
+.buttonClientes{
+    -fx-text-fill: white;
+    -fx-cursor: hand;
+    -fx-font-family:"Cal Sans", sans-serif;
+    -fx-font-size: 20px;
+}
+
+.add{
+    -fx-background-color: #2db137;
+}
+.add:hover{
+    -fx-background-color: white;
+    -fx-text-fill: #2db137;
+    -fx-border-width: 1px;
+    -fx-border-color: #2db137;
+    -fx-cursor: hand;
+    -fx-font-family: "Cal Sans", sans-serif;
+    -fx-font-size: 20px;
+}
+
+.update{
+    -fx-background-color:#106dbb;
+}
+
+.update:hover{
+    -fx-background-color: white;
+    -fx-text-fill: #106dbb;
+    -fx-border-width: 1px;
+    -fx-border-color: #106dbb;
+    -fx-cursor: hand;
+    -fx-font-family: "Cal Sans", sans-serif;
+    -fx-font-size: 20px;
+}
+
+.print{
+    -fx-background-color: #9c9c9a;
+}
+
+.print:hover{
+    -fx-background-color: white;
+    -fx-text-fill: #9c9c9a;
+    -fx-border-width: 1px;
+    -fx-border-color:#9c9c9a;
+    -fx-cursor: hand;
+    -fx-font-family:"Cal Sans", sans-serif;
+    -fx-font-size: 20px;
+}
+
+.font{
+    -fx-font-family: "Cal Sans", sans-serif;
+}
+
+.mainAddClient{
+ -fx-background-color: linear-gradient(from 0.0% 0.0% to 100.0% 100.0%, #026fb1 0.0%, #227b0d 100.0%);
+}
+
+.titulosAddClient {
+    -fx-font-family: "Cal Sans", sans-serif;
+    -fx-font-size: 30px;
+    -fx-text-fill: white;
+}
+
+.camposAddClient {
+    -fx-text-fill: linear-gradient(from 0.0% 0.0% to 100.0% 100.0%, #026fb1 0.0%, #227b0d 100.0%);
+    -fx-font-family: "Cal Sans", sans-serif;
+    -fx-font-size: 18px;
+}
+
+
+.colorCamposAddClient {
+    -fx-background-color: linear-gradient(from 0.0% 0.0% to 100.0% 100.0%, #b5d4e3 0.0%, #bdd8b9 100.0%);
+    -fx-font-family: "Cal Sans", sans-serif;
+    -fx-font-size: 14px;
+    -fx-text-fill: black;
+}
+

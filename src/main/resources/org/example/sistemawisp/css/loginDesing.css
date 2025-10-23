@@ -1,0 +1,31 @@
+
+
+
+.gradiente{
+    -fx-background-color: rgb(2,111,177);
+    -fx-background-color: linear-gradient(rgba(2,111,177,1) 20%, rgba(34,123,13,1) 100%);
+
+}
+
+.buttonLogin{
+    -fx-border-radius: 50px;
+    -fx-background-radius: 50px;
+}
+
+.txtfLogin{
+    -fx-background-insets: 0, 0 0 1 0;
+    -fx-background-color: transparent;
+    -fx-border-color: linear-gradient(rgba(2,111,177,1) 20%, rgba(34,123,13,1) 100%);
+}
+
+.createButton{
+    -fx-background-color: transparent;
+    -fx-border-color: #ffff;
+    -fx-border-width: 1px;
+}
+
+.txtRegister{
+    -fx-background-insets: 0, 0 0 1 0;
+    -fx-background-color: transparent;
+    -fx-border-color: linear-gradient(rgba(2,111,177,1) 20%, rgba(34,123,13,1) 100%);
+}
